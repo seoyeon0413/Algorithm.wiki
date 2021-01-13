@@ -1,5 +1,4 @@
 ### Get Input
-ex.
 ~~~python
 # N, M, K를 공백으로 구분하여 입력받기
 n, m, k = map(int, input().split())
@@ -9,7 +8,6 @@ data = list(map(int, input().split()))
 
 ### ord
 : ASCII 코드 리턴
-ex.
 ~~~python
 column = int(ord(input_data[0])) - int(ord('a')) + 1
 ~~~
