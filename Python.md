@@ -31,6 +31,7 @@ for step in steps:
   next_col = column + step[1]
 ~~~
 
+## 자료구조
 ### 스택(Stack)
 ~~~python
 stack = []
@@ -49,3 +50,27 @@ print(stack[::-1]) # 최상단 원소부터 출력
 - 결과
 [5,2,3,1]
 [1,3,2,5]
+
+### 큐(Queue)
+~~~python
+from collections import duque
+
+# Queue 구현을 위해 deque 라이브러리 사용
+queue = deque()
+
+queue.append(5)
+queue.append(2)
+queue.append(3)
+queue.append(7)
+queue.popleft()
+queue.append(1)
+queue.append(4)
+queue.popleft()
+
+print(queue)
+queue.reverse()
+print(queue)
+~~~
+- 결과
+deque([3,7,1,4])
+deque([4,1,7,3])
