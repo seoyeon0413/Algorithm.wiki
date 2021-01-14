@@ -72,5 +72,8 @@ queue.reverse() # 다음 출력을 위해 역순으로 바꾸기
 print(queue) # 나중에 들어온 원소부터 출력
 ~~~
 - 결과
-deque([3,7,1,4])
+deque([3,7,1,4])  
 deque([4,1,7,3])
+
+### 람다(lambda)
+lambda 인자 : 표현식, 원소
