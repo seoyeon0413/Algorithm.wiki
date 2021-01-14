@@ -77,3 +77,6 @@ deque([4,1,7,3])
 
 ### 람다(lambda)
 lambda 인자 : 표현식, 원소
+
+### sorted()
+sorted(arr, key=lambda x:x[1]) -> 뒤에 기준이 되는 key값을 lambda를 사용해서 적어주기
