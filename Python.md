@@ -80,3 +80,14 @@ lambda 인자 : 표현식, 원소
 
 ### sorted()
 sorted(arr, key=lambda x:x[1]) -> 뒤에 기준이 되는 key값을 lambda를 사용해서 적어주기
+
+### 빠르게 입력받기
+~~~python
+import sys
+# 하나의 문자열 데이터 입력받기
+input_data = sys.stdin.readline().rstrip()
+
+# 입력받은 문자열 그대로 출력
+print(input_ata)
+~~~
+- rstrip(): readline()으로 입력하면 입력 후 엔터가 줄 바꿈 기호로 입력되는데, 이 공백 문자를 제거하기 위해 사용
